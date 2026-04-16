@@ -1,0 +1,24 @@
+<html> 
+<head> 
+<title>My City - Kohima</title> 
+<style>
+@keyframe blink
+0% { opacity:1;}
+50% { opacity:0;}
+100% { opacity:1;}
+</style>
+</head> 
+<body> 
+<h1 style="color:blue; font-size:50px; text-align:center;">Kohima City</h1> 
+<h2 style="color:red; font-family:Arial;">Kohima War Cemetery</h2> 
+<h2 style="color:green; font-family:Courier; font-style:italic;">Dzukou Valley</h2> 
+<h2 style="color:purple; font-family:Verdana; font-weight:bold;">Kohima Cathedral</h2> 
+<h2 style="color:orange; font-family:Times New Roman;"><span style="animation:blink 0.7s infinite;">Kohima College</span> </h2>
+<marquee>Welcome to Kohima – the beautiful hill capital of Nagaland!</marquee> 
+ 
+</body> 
+</html> 
+ 
+ 
+ 
+ 	 
